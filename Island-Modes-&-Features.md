@@ -115,7 +115,7 @@ Protects laptop battery lifespan by preventing prolonged 100% saturation while c
 ## System Glance & Mini Dashboard
 
 Triggered via `Super + G`, Control Center, or `quickshell ipc call glance toggle`:
-* **User Profile & Diagnostics**: Circular user avatar, hostname, system uptime, and multi-metric battery telemetry (`⚡ 71% • 80% Cap • 100% Health`).
+* **User Profile & Diagnostics**: Circular user avatar, hostname, system uptime, and multi-metric battery telemetry (`71% • 80% Cap • 100% Health`).
 * **Hardware Meters**: Real-time meters for CPU utilization & core temperature, RAM & Swap consumption, active network throughput (`↓ MB/s`, `↑ KB/s`), and disk storage.
 * **Package Updates**: Multi-distro update checking across Arch Linux (`checkupdates`/`pacman`), Debian/Ubuntu (`apt`), Fedora (`dnf`), and openSUSE (`zypper`), with one-click terminal updater.
 * **Kernel & Scheduler Telemetry**: Active Linux kernel release, CPU governor (`powersave`), 1m/5m/15m system load averages, and active scheduling tasks.

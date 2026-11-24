@@ -6,21 +6,21 @@ When resting, it sits compactly in your bar or screen corner as a minimalist pil
 
 ---
 
-## ⚡ Quick Navigation
+## Quick Navigation
 
 | Guide | Description |
 |---|---|
-| 📦 **[Installation Guide](Installation-Guide)** | Installation methods for Arch Linux, Debian/Ubuntu, Fedora, openSUSE, and NixOS. |
-| 🪟 **[Compositor Integration](Compositor-Integration)** | Complete setup, keybindings, window rules, and idle daemon configs for Hyprland and niri. |
-| 🎨 **[Island Modes & Features](Island-Modes-&-Features)** | Deep dive into Dynamic Island vs Top Notch, Multi-Audio, Screen Recording, Battery Health, and Lockscreen. |
-| 🎛️ **[Audio Equalizer Daemon](Audio-Equalizer-Daemon)** | Architecture, PipeWire filter-chains, real-time SIMD DSP FrameRing, and socket IPC of `tide-equalizer`. |
-| ⚙️ **[Configuration & Theming](Configuration-&-Theming)** | Using the Config App, editing `config.json`, and setting up live hot-reloading Matugen color themes. |
-| ⌨️ **[IPC & CLI Reference](IPC-&-CLI-Reference)** | Exhaustive list of `quickshell ipc call` commands, desktop binaries, and scripting hooks. |
-| 🩺 **[Troubleshooting & FAQ](Troubleshooting-&-FAQ)** | Common questions, permissions, audio routing solutions, log inspections, and debugging. |
+| **[Installation Guide](Installation-Guide)** | Installation methods for Arch Linux, Debian/Ubuntu, Fedora, openSUSE, and NixOS. |
+| **[Compositor Integration](Compositor-Integration)** | Complete setup, keybindings, window rules, and idle daemon configs for Hyprland and niri. |
+| **[Island Modes & Features](Island-Modes-&-Features)** | Deep dive into Dynamic Island vs Top Notch, Multi-Audio, Screen Recording, Battery Health, and Lockscreen. |
+| **[Audio Equalizer Daemon](Audio-Equalizer-Daemon)** | Architecture, PipeWire filter-chains, real-time SIMD DSP FrameRing, and socket IPC of `tide-equalizer`. |
+| **[Configuration & Theming](Configuration-&-Theming)** | Using the Config App, editing `config.json`, and setting up live hot-reloading Matugen color themes. |
+| **[IPC & CLI Reference](IPC-&-CLI-Reference)** | Exhaustive list of `quickshell ipc call` commands, desktop binaries, and scripting hooks. |
+| **[Troubleshooting & FAQ](Troubleshooting-&-FAQ)** | Common questions, permissions, audio routing solutions, log inspections, and debugging. |
 
 ---
 
-## 🌟 Key Highlights
+## Key Highlights
 
 * **Fluid Dual-Style Morphing**: Seamlessly switch between the floating **Dynamic Island** (capsule pill with customizable top margin) and top-attached **MacBook-Style Notch** (flush with top bezel at `y: 0`, 0px top corners, smooth rounded bottom corners) with `Super + Alt + N` or via settings.
 * **Native 10-Band DSP Equalizer**: Dedicated low-latency C++ audio daemon (`tide-equalizer`) with 10 peaking biquad filters, 8 curated presets, stereo balance, and zero-resource on-demand lifecycle (0% CPU, 0 MB RAM when disabled).
@@ -33,7 +33,7 @@ When resting, it sits compactly in your bar or screen corner as a minimalist pil
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Install on Arch Linux:
 ```bash
