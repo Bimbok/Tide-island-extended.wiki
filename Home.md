@@ -23,10 +23,11 @@ When resting, it sits compactly in your bar or screen corner as a minimalist pil
 ## Key Highlights
 
 * **Fluid Dual-Style Morphing**: Seamlessly switch between the floating **Dynamic Island** (capsule pill with customizable top margin) and top-attached **MacBook-Style Notch** (flush with top bezel at `y: 0`, 0px top corners, smooth rounded bottom corners) with `Super + Alt + N` or via settings.
+* **Unified Spotlight Search & Math Evaluator**: macOS-style Spotlight modal (`Super + Space`) with application launching, inline clipboard search (`clip <query>`), safe arithmetic/conversions without `eval()`, direct URL opening, battery profile control, and local file lookup.
 * **Native 10-Band DSP Equalizer**: Dedicated low-latency C++ audio daemon (`tide-equalizer`) with 10 peaking biquad filters, 8 curated presets, stereo balance, and zero-resource on-demand lifecycle (0% CPU, 0 MB RAM when disabled).
 * **Multi-Device Simultaneous Output ("Multi-Audio")**: Play audio across multiple physical outputs (e.g. Speakers + Bluetooth earbuds + USB DAC) at the same time with independent device sliders and automatic PipeWire combined-sink orchestration.
 * **Native GPU Screen Recorder & Instant Replay**: Dedicated screen recorder powered by `gpu-screen-recorder` with zero-overhead `pidfd` monitoring, mic capture, and 10s/30s/60s instant replay clipping.
-* **Battery Health & Conservation Mode**: Direct hardware control for laptop battery lifespan (e.g. Lenovo IdeaPad 80% charge threshold or generic `charge_control_end_threshold`).
+* **Battery Profile & Health Mode**: Direct 3-mode power profile selector (Power Saver, Balanced, Performance) and laptop battery conservation threshold (80%).
 * **System Glance & Mini Dashboard**: On-demand system dashboard (`Super + G`) displaying live CPU/RAM/GPU telemetry, disk capacity, network throughput, Linux kernel/scheduler stats, and multi-distro package update checks (Arch, Debian/Ubuntu, Fedora, openSUSE).
 * **Native Dynamic Island Lockscreen**: Authentic Wayland lockscreen (`tide-island-lock`) with zoom-blur morphing, hero media player, live audio visualizer, PAM security, lockout detection, and multi-monitor ambient standby.
 * **Resource Efficient**: Engineered for ~0.1%–0.5% idle CPU usage, ~50–65 MB unique process RAM, and fully on-demand background daemons.

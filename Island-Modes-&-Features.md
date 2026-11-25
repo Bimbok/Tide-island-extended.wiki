@@ -20,6 +20,8 @@ Tide Island Extended incorporates a wide spectrum of modular desktop widgets and
 13. [Lyrics Displayer](#lyrics-displayer)
 14. [Clipboard History & File Shelf](#clipboard-history--file-shelf)
 15. [Weather & Calendar](#weather--calendar)
+16. [Unified Spotlight Search & Calculator](#unified-spotlight-search--calculator)
+17. [Battery Profile Management](#battery-profile-management)
 
 ---
 
@@ -163,3 +165,28 @@ Wayland lockscreen invoked via `tide-island-lock`, `tide-island --lock`, or desk
 
 * **Weather (`Super + E`)**: Automatic geolocation or custom city name, temperature units (°C or °F), conditions glyphs, and multi-day forecast.
 * **Calendar (`Super + K`)**: Interactive month view with week numbers, relative date indicators, and integrated scratchpad notes (saved automatically per day).
+
+---
+
+## Unified Spotlight Search & Calculator
+
+* **Spotlight Interface (`Super + Space`)**: macOS-style unified modal search launcher.
+* **Application Launcher**: Instant search over desktop entries with asynchronous icon loading and fallback character badges.
+* **Inline Clipboard Search**: Type `clip <query>` or `cb <query>` to search and paste recent clipboard snippets directly from Spotlight.
+* **Math & Scientific Calculation**: Hand-parsed arithmetic (`2 + 2 * 3`), powers, trigonometric functions, roots (`sqrt(144)`), and percentages without `eval()`.
+* **Unit & Data Conversions**: Real-time conversions for length (`10 km to mi`), temperature (`72 F to C`), mass (`5 kg to lbs`), and digital storage (`16 GB to MB`).
+* **Direct Web & URL Launching**: Paste or type valid domains/URLs to open directly in the default browser.
+* **Frecency Auto-Ranking**: Dynamically ranks recently and frequently launched items with half-life decay.
+* **Local File Lookup**: Debounced background search powered by `fd`.
+* **Lazy On-Demand Lifecycle**: Completely unloads from memory when closed (0% CPU, 0 MB RAM idle).
+
+---
+
+## Battery Profile Management
+
+* **3-Mode Carousel**: Intuitive toggle between **Power Saver** (`power-saver`), **Balanced** (`balanced`), and **Performance** (`performance`).
+* **Shared Reusable Component**: Seamlessly integrated inside both the Control Center drawer and Spotlight Search hero banner.
+* **Interactive Control**: Supports both smooth horizontal dragging/swiping and direct 1-click slot selection.
+* **Hardware Thresholds**: Integrated with laptop battery conservation mode badge (e.g. 80% charge threshold).
+* **CLI & IPC Control**: Scriptable via `quickshell ipc call battery setProfile <mode>`, `setSaver`, `setBalanced`, and `setPerformance`.
+
