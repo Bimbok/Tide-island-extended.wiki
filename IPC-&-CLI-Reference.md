@@ -79,6 +79,12 @@ quickshell ipc call <target> <method> [args...]
 | `quickshell ipc call powerMenu toggle` | None | Toggle session power menu (sleep, reboot, poweroff) |
 | `quickshell ipc call tide togglePowerMenu` | None | Alternative trigger for Power Menu |
 | `quickshell ipc call notificationCenter toggle` | None | Toggle Notification Center |
+| `quickshell ipc call notificationCenter toggleDnd` | None | Toggle native Do Not Disturb mode (`enabled` / `disabled`) |
+| `quickshell ipc call notificationCenter enableDnd` | None | Enable native Do Not Disturb mode |
+| `quickshell ipc call notificationCenter disableDnd` | None | Disable native Do Not Disturb mode |
+| `quickshell ipc call notificationCenter dndStatus` | None | Query native Do Not Disturb status |
+| `quickshell ipc call controlCenter toggleDnd` | None | Toggle Do Not Disturb via `controlCenter` target (also supports `enableDnd`, `disableDnd`, `dndStatus`) |
+| `quickshell ipc call island toggleDnd` | None | Toggle Do Not Disturb via `island` target (also supports `enableDnd`, `disableDnd`, `dndStatus`) |
 | `quickshell ipc call tide toggleNotificationCenter` | None | Alternative trigger for Notification Center |
 
 ### Productivity & System Utilities

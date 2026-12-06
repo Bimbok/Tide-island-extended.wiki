@@ -6,7 +6,7 @@ Tide Island Extended is highly customizable through a dedicated graphical settin
 
 ## Table of Contents
 1. [Tide Island Settings App](#tide-island-settings-app)
-2. [Configuration Schema (`config.json`)](#configuration-schema-configjson)
+2. [Configuration Schema (`userconfig.json`)](#configuration-schema-userconfigjson)
 3. [Dynamic Palettes & Matugen](#dynamic-palettes--matugen)
 4. [Custom Page Configuration](#custom-page-configuration)
 5. [Sound & Notification Feedback](#sound--notification-feedback)
@@ -24,15 +24,15 @@ tide-island-config-app
 ### Key Tabs in Settings:
 * **General**:
   * Island Style: Toggle between floating **Island** and top-attached **Notch**.
-  * Positioning: Offset margins, capsule width/height, animation speeds.
-  * Autostart & Service status controls.
+  * Positioning & Visibility: Offset margins, capsule width/height, `islandAboveFullscreen` (layer above fullscreen windows), and `islandOutputs` (monitor allow-list such as `eDP-1, HDMI-A-1`).
+  * Notifications & Focus: **Do Not Disturb** (`dndEnabled`) and **Allow Critical Alerts** (`dndAllowCritical`).
 * **Modules & Panels**:
   * Enable/disable individual components (Music, System Glance, Calendar, Weather, Tray).
   * Configure island click interactions (Left Click, Middle Click, Right Click actions).
 * **Color & Wallpaper**:
   * Inspect active color tokens.
   * One-click Matugen template installer and TOML copy assistant.
-  * Capsule background opacity slider (`islandBackgroundOpacity`).
+  * Unified capsule & flyout background opacity slider (`islandBackgroundOpacity`), synchronized across the island capsule, `GlassSurface` panels, and privacy bubbles.
 * **Shortcuts**:
   * Interactive shortcut recorder for Hyprland and niri shortcuts.
 * **Lockscreen**:
@@ -43,48 +43,33 @@ tide-island-config-app
 
 ---
 
-## Configuration Schema (`config.json`)
+## Configuration Schema (`userconfig.json`)
 
-Tide Island stores its settings in:
+Tide Island stores its active configuration in:
 ```
-~/.config/tide-island/config.json
+~/.config/tide-island/userconfig.json
 ```
 
-### Sample Configuration
+### Sample Key Options
 ```json
 {
-  "general": {
-    "islandStyle": "island",
-    "topMargin": 12,
-    "islandBackgroundOpacity": 0.85,
-    "animationDuration": 250
-  },
-  "modules": {
-    "mediaPlayer": true,
-    "systemGlance": true,
-    "calendar": true,
-    "weather": true,
-    "screenRecorder": true,
-    "equalizer": true
-  },
-  "interactions": {
-    "leftClickAction": "togglePlayer",
-    "middleClickAction": "toggleControlCenter",
-    "rightClickAction": "toggleClipboard"
-  },
-  "weather": {
-    "city": "",
-    "unit": "celsius",
-    "refreshMinutes": 30
-  },
-  "lockscreen": {
-    "blurEnabled": true,
-    "showMediaPlayer": true,
-    "showPowerActions": true,
-    "showBattery": true,
-    "customWallpaperPath": "",
-    "pamService": "login"
-  }
+  "islandStyle": "island",
+  "islandTopMargin": 12,
+  "islandBackgroundOpacity": 85,
+  "islandAboveFullscreen": false,
+  "islandOutputs": [],
+  "dndEnabled": false,
+  "dndAllowCritical": true,
+  "weatherEnabled": true,
+  "weatherLocation": "",
+  "weatherUnits": "metric",
+  "weatherRefreshInterval": 1800000,
+  "lockscreenBlur": true,
+  "lockscreenMedia": true,
+  "lockscreenPowerActions": true,
+  "lockscreenShowBattery": true,
+  "lockscreenWallpaperPath": "",
+  "lockscreenPamService": "login"
 }
 ```
 
@@ -146,4 +131,4 @@ Tide Island delivers visual on-screen display (OSD) feedback directly inside the
 * **Microphone adjustments**: Displays input gain and mute status (`[   XX%  ◯ ]`).
 * **Brightness adjustments**: Sun glyph morphs with backlight intensity (`<30%`, `30%–70%`, `>70%`).
 * **Battery transitions**: Alerts for charging, discharging, and 80% conservation threshold engagement.
-* **Desktop Notifications**: Notification previews expand gracefully into interactive dynamic island capsules with inline action buttons.
+* **Desktop Notifications & DND**: Interactive capsule popups with inline action buttons when DND is off, or silent queuing into Notification History with an unread dot on the resting pill when Do Not Disturb is active.

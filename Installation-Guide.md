@@ -63,10 +63,10 @@ cd Tide-island-extended
 ### Dependency Handling
 The installer checks for:
 * **Core Runtime**: `quickshell` (>= v0.3.0), `qt6-base`, `qt6-declarative`, `qt6-svg`, `pipewire`, `wireplumber`, `libpipewire-0.3`, `pam`.
-* **Optional Features**: `cliphist`, `wl-clipboard`, `gpu-screen-recorder`, `cava`, `hyprsunset` / `gammastep`, `matugen`.
+* **Optional Features**: `cliphist`, `wl-clipboard`, `gpu-screen-recorder`, `cava`, `hyprsunset` / `gammastep`, `matugen`, `util-linux` (`rfkill` Bluetooth unblocking), `xdg-utils` (file/folder/link opening).
 * **Build Tools**: `cmake`, `ninja`, `gcc`/`clang`, `pkg-config`.
 
-Quickshell is used from `/usr/bin/quickshell` if present; otherwise, `install.sh` automatically compiles and installs the verified Quickshell release compatible with Tide Island.
+`install.sh` defaults to building with `-DSERVICE_PAM=ON` for native lockscreen PAM authentication. Quickshell is used from `/usr/bin/quickshell` if present; otherwise, `install.sh` automatically compiles and installs the verified Quickshell release compatible with Tide Island.
 
 ---
 

@@ -14,7 +14,7 @@ When resting, it sits compactly in your bar or screen corner as a minimalist pil
 | **[Compositor Integration](Compositor-Integration)** | Complete setup, keybindings, window rules, and idle daemon configs for Hyprland and niri. |
 | **[Island Modes & Features](Island-Modes-&-Features)** | Deep dive into Dynamic Island vs Top Notch, Multi-Audio, Screen Recording, Battery Health, and Lockscreen. |
 | **[Audio Equalizer Daemon](Audio-Equalizer-Daemon)** | Architecture, PipeWire filter-chains, real-time SIMD DSP FrameRing, and socket IPC of `tide-equalizer`. |
-| **[Configuration & Theming](Configuration-&-Theming)** | Using the Config App, editing `config.json`, and setting up live hot-reloading Matugen color themes. |
+| **[Configuration & Theming](Configuration-&-Theming)** | Using the Config App, editing `userconfig.json`, and setting up live hot-reloading Matugen color themes. |
 | **[IPC & CLI Reference](IPC-&-CLI-Reference)** | Exhaustive list of `quickshell ipc call` commands, desktop binaries, and scripting hooks. |
 | **[Troubleshooting & FAQ](Troubleshooting-&-FAQ)** | Common questions, permissions, audio routing solutions, log inspections, and debugging. |
 

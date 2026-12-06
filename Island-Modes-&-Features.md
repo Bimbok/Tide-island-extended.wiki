@@ -52,7 +52,7 @@ When any Bluetooth earphone, headset, or audio device connects:
 ## Control Center Drawer Grid
 
 The redesigned Control Center features a symmetrical 2×2 drawer layout:
-* **Row 1**: Battery power profile selector (`power-profiles-daemon`) alongside quick Silent and Night light toggles.
+* **Row 1**: Battery power profile selector (`power-profiles-daemon`) alongside quick **Silent (Native Do Not Disturb)** and **Night Light** toggles (plus automatic Bluetooth `rfkill` unblocking when powering on adapters).
 * **Row 2**: Horizontal scrolling System Tray (SNI) paired with a compact Screen Recorder companion card.
 
 ---
@@ -60,8 +60,17 @@ The redesigned Control Center features a symmetrical 2×2 drawer layout:
 ## Horizontal Scrolling System Tray (SNI)
 
 * Fully interactive freedesktop StatusNotifierItem (SNI) tray embedded inside the Control Center drawer.
-* Item count pill badge, 34×34 squircle icon tiles, and edge fade gradient masks when overflowed.
-* Supports left-click activate, right-click context menus, scroll events, and hover tooltips.
+* Item count pill badge, 34×34 adaptive-contrast squircle icon tiles, and edge fade gradient masks when overflowed.
+* Native embedded popup & nested submenu support (`TrayMenu`) via right-click/context menu actions, left-click activate, scroll events, and hover tooltips.
+
+---
+
+## Native Do Not Disturb & Notification History
+
+* **Zero External Dependencies**: Persistent native DND state stored in `userconfig.json` (`dndEnabled`, `dndAllowCritical`) without requiring `swaync`.
+* **Silent Routing & Unread Counter**: Notifications arriving while DND is enabled (or while overlays are open) are silently captured into **Notification History** and increment an accent unread dot indicator beside the resting clock pill.
+* **Critical Alert Bypass**: Urgency `2` (critical) alerts can still break through as popups when `dndAllowCritical` is enabled.
+* **Quick Controls**: Toggle directly from Control Center's **Silent** tile, Notification Center's header bell button, Spotlight (`Do Not Disturb`), `Tide Island Settings -> General`, or IPC.
 
 ---
 
@@ -156,7 +165,7 @@ Wayland lockscreen invoked via `tide-island-lock`, `tide-island --lock`, or desk
 ## Clipboard History & File Shelf
 
 * **Clipboard History (`Super + V`)**: Powered by `cliphist` with asynchronous image decoding and race-condition guards.
-* **File Shelf**: Drag and drop temporary files or images onto the shelf for quick access across workspaces.
+* **File Shelf**: Drag and drop temporary files or images onto the shelf for quick access across workspaces, with a one-click **Clear All** action.
 * Direct supervision via Quickshell eliminates redundant background wrapper scripts.
 
 ---
